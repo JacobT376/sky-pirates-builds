@@ -1,0 +1,30 @@
+Sky Pirates - multiplayer test build (Windows)
+==============================================
+
+Keep both files together in one folder:
+  SkyPirates.exe
+  godot_aerodynamic_physics.windows.template_release.x86_64.dll
+
+Windows may say "Windows protected your PC" because the game isn't signed.
+Click "More info", then "Run anyway".
+
+Playing together
+----------------
+1. One person hosts: open the game, click Host in the menu, then Fly.
+   Windows will ask about the firewall the first time: click Allow.
+2. Everyone else types the host's IP address in the menu, clicks Join, then Fly.
+
+Same house / same Wi-Fi: use the host's local IP (like 192.168.1.23).
+  The host can find it by running "ipconfig" in a Command Prompt
+  (the IPv4 Address line).
+
+Over the internet, pick one:
+  a) Easiest: everyone installs Tailscale (free, tailscale.com), signs in to
+     the same network, and joins using the host's Tailscale IP (100.x.x.x).
+  b) The host forwards UDP port 7777 on their router to their PC, and
+     friends join with the host's public IP.
+
+Controls
+--------
+Mouse to aim and fly, left mouse or Space to fire, Shift/Ctrl throttle
+(hold Shift about 2 s to take off), L opens the loadout and multiplayer menu, R resets your plane.
