@@ -35,7 +35,7 @@ Controls
 --------
 Mouse to aim and fly, left mouse or Space to fire, Shift/Ctrl throttle
 (hold Shift about 2 s to take off), L opens the loadout and multiplayer menu,
-Esc opens options (volume, graphics, exit), R resets your plane.
+Esc opens options (volume and music, graphics, exit), R resets your plane.
 
 Out of ammo? Press G to open the canopy and fire your revolver (aim with the
 mouse). Going down? Press B to bail out; you can still shoot your revolver
