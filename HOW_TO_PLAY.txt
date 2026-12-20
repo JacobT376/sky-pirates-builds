@@ -19,6 +19,12 @@ Same house / same Wi-Fi: use the host's local IP (like 192.168.1.23).
   The host can find it by running "ipconfig" in a Command Prompt
   (the IPv4 Address line).
 
+Type your name in the menu so everyone sees who is who.
+
+Bounty mission: the host (or a solo player) clicks "Bounty: Break up the
+Gull Rock gang" in the L menu. Bounty hunters and their ace, Silas Crane,
+come in from the open sea and attack. Shoot them all down to get paid.
+
 Over the internet, pick one:
   a) Easiest: everyone installs Tailscale (free, tailscale.com), signs in to
      the same network, and joins using the host's Tailscale IP (100.x.x.x).
