@@ -1,8 +1,9 @@
 Sky Pirates - multiplayer test build (Windows)
 ==============================================
 
-Keep both files together in one folder:
+Keep all the files together in one folder:
   SkyPirates.exe
+  SkyPirates.pck
   godot_aerodynamic_physics.windows.template_release.x86_64.dll
 
 Windows may say "Windows protected your PC" because the game isn't signed.
