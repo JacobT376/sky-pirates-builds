@@ -30,3 +30,9 @@ Controls
 Mouse to aim and fly, left mouse or Space to fire, Shift/Ctrl throttle
 (hold Shift about 2 s to take off), L opens the loadout and multiplayer menu,
 Esc opens options (volume, graphics, exit), R resets your plane.
+
+If the game crashes
+-------------------
+Start it again: it notices and saves a crash report. Click "Copy report"
+(or "Open folder") and send it to Jacob. Esc > "Logs folder" opens the same
+place any time. Nothing is sent automatically.
