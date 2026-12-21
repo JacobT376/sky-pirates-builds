@@ -1,4 +1,4 @@
-Sky Pirates - multiplayer test build (Windows)
+Sky Pirates - multiplayer test build (Windows, Linux, Android)
 ==============================================
 
 Keep all the files together in one folder:
@@ -16,6 +16,20 @@ SkyPirates.pck and the .so file beside it. Needs a 64-bit PC with Vulkan
 graphics drivers (most from the last ten years). Linux and Windows players
 can play together.
 
+Android phones (SkyPirates-android-test.apk): download the file on the
+phone and open it. Android will ask to allow installs from your browser or
+files app: allow it, then Install. If Play Protect warns that the app is
+unknown, tap "Install anyway" (the game isn't on the Play Store yet).
+Needs a 64-bit phone (Android 7 or newer, most phones from 2017 on).
+Phones play together with Windows and Linux players on the same version.
+A phone can join, but let a PC host: mobile data usually blocks hosting.
+
+Phone controls: drag on the right of the screen to aim, slide the strip on
+the left for throttle, hold FIRE to shoot. Bail, Park, Ashore, Canopy, Cam,
+Respawn and Menu are buttons. On foot, a stick appears under your left
+thumb (push it far to run), drag on the right to look, Jump and Use are
+buttons.
+
 Playing together
 ----------------
 1. One person hosts: open the game, click Host in the menu, then Fly.
@@ -31,6 +45,11 @@ Type your name in the menu so everyone sees who is who.
 Bounty mission: the host (or a solo player) clicks "Bounty: Break up the
 Gull Rock gang" in the L menu. Bounty hunters and their ace, Silas Crane,
 come in from the open sea and attack. Shoot them all down to get paid.
+
+More missions on the same board: escort the mail plane to Lantern Key, the
+Gull Rock Air Rally (rings against the clock, each player flies it alone),
+raid the smugglers' fuel depot, and hunt the Storm Ray (hit its glowing
+spots). One mission runs at a time.
 
 Over the internet, pick one:
   a) Easiest: everyone installs Tailscale (free, tailscale.com), signs in to

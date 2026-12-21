@@ -8,6 +8,8 @@ This repo only hosts downloads; the game's source is kept elsewhere.
 Grab the latest zip from **[Releases](../../releases/latest)**, unzip it, and run `SkyPirates.exe` (Windows, 64-bit).
 Keep the `.dll` next to the `.exe`. If Windows says "Windows protected your PC", click **More info → Run anyway**.
 
+Linux: get the `.tar.gz` from the same page. Android phones: open `SkyPirates-android-test.apk` on the phone and allow the install. Phones, Linux and Windows can all play together on the same version; see HOW_TO_PLAY.txt.
+
 See [HOW_TO_PLAY.txt](HOW_TO_PLAY.txt) for hosting and joining a multiplayer game and the controls.
 
 ## Credits and licences
