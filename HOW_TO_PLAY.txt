@@ -63,3 +63,12 @@ If the game crashes
 Start it again: it notices and saves a crash report. Click "Copy report"
 (or "Open folder") and send it to Jacob. Esc > "Logs folder" opens the same
 place any time. Nothing is sent automatically.
+
+Graphics driver crashes (often AMD cards)
+-----------------------------------------
+If the game closes with a "Vulkan device lost" error, switch it to
+DirectX 12. After such a crash the game offers this itself when you start it
+again: leave "Use DirectX 12 from now on" ticked and click Restart now. You
+can also turn it on or off any time in Esc > Options > Graphics. If it
+crashes before you reach the menu, double-click "Start with DirectX 12.bat"
+in the game folder instead. Updating your graphics driver helps too.
