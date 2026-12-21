@@ -38,8 +38,18 @@ Mouse to aim and fly, left mouse or Space to fire, Shift/Ctrl throttle
 Esc opens options (volume and music, graphics, exit), R resets your plane.
 
 Out of ammo? Press G to open the canopy and fire your revolver (aim with the
-mouse). Going down? Press B to bail out; you can still shoot your revolver
-under the parachute.
+mouse). Going down? Press B to bail out, and B again to pull your chute;
+you can still shoot your revolver under the parachute.
+
+In the harbour, press P to auto-park at the jetty (eight moorings, so the
+whole crew can park at once). Stopped by the shore, press X to step out and
+walk (WASD, Shift to run, Space to jump, E to sit, talk or use the bounty
+board in the tavern). R takes you straight back to your plane.
+
+Customise: L, then "Customise plane and pilot" to pick your paint and your
+pilot's jacket, scarf and helmet. Everyone sees your colours.
+
+Up to eight players can join one game.
 
 If the game crashes
 -------------------
