@@ -9,6 +9,13 @@ Keep all the files together in one folder:
 Windows may say "Windows protected your PC" because the game isn't signed.
 Click "More info", then "Run anyway".
 
+Linux (SkyPirates-linux-test.tar.gz): unpack it with
+  tar -xzf SkyPirates-linux-test.tar.gz
+then run ./SkyPirates.x86_64 from inside the SkyPirates folder. Keep
+SkyPirates.pck and the .so file beside it. Needs a 64-bit PC with Vulkan
+graphics drivers (most from the last ten years). Linux and Windows players
+can play together.
+
 Playing together
 ----------------
 1. One person hosts: open the game, click Host in the menu, then Fly.
