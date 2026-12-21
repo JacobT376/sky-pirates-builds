@@ -66,9 +66,9 @@ place any time. Nothing is sent automatically.
 
 Graphics driver crashes (often AMD cards)
 -----------------------------------------
-If the game closes with a "Vulkan device lost" error, switch it to
-DirectX 12. After such a crash the game offers this itself when you start it
-again: leave "Use DirectX 12 from now on" ticked and click Restart now. You
-can also turn it on or off any time in Esc > Options > Graphics. If it
-crashes before you reach the menu, double-click "Start with DirectX 12.bat"
-in the game folder instead. Updating your graphics driver helps too.
+The game opens on a start screen where you pick how it draws: Vulkan
+(default), DirectX 12, or OpenGL safe mode. If it closes with a "Vulkan
+device lost" error, pick DirectX 12 and click Play (it restarts itself).
+If that still crashes, pick OpenGL safe mode. The screen shows what it is
+drawing with right now. You can change it later in Esc > Options > Graphics,
+or turn the start screen off. Updating your graphics driver helps too.
