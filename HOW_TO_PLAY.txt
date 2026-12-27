@@ -26,9 +26,9 @@ A phone can join, but let a PC host: mobile data usually blocks hosting.
 
 Phone controls: drag on the right of the screen to aim, slide the strip on
 the left for throttle, hold FIRE to shoot. Bail, Park, Ashore, Canopy, Cam,
-Respawn and Menu are buttons. On foot, a stick appears under your left
-thumb (push it far to run), drag on the right to look, Jump and Use are
-buttons.
+Respawn and Menu are buttons. On the water, arrows on the left steer.
+On foot, a stick appears under your left thumb (push it far to run), drag
+on the right to look, Jump and Use are buttons.
 
 Playing together
 ----------------
@@ -60,19 +60,33 @@ Over the internet, pick one:
 Controls
 --------
 Mouse to aim and fly, left mouse or Space to fire, Shift/Ctrl throttle
-(hold Shift about 2 s to take off), L opens the loadout and multiplayer menu,
-Esc opens options (volume and music, graphics, exit), R resets your plane.
+(hold Shift about 2 s to take off), Q/E rudder (also turns the plane while
+you fly with the mouse), mouse wheel zooms the camera, hold right mouse to
+look around. L opens the loadout and multiplayer menu, Esc opens options
+(volume and music, graphics, exit), R resets your plane.
 Slow PC? Esc > Options > Graphics > Performance mode gives you the phone
-version's lighter island (restart to turn full detail back on).
+version's lighter island.
 
-Out of ammo? Press G to open the canopy and fire your revolver (aim with the
-mouse). Going down? Press B to bail out, and B again to pull your chute;
-you can still shoot your revolver under the parachute.
+Press G to open the canopy and draw your revolver (aim with the mouse), any
+time: in the plane, on foot, under the parachute or treading water. Going
+down? Press B to bail out, and B again to pull your chute. Plane still fine?
+Hold B for a second to jump out anyway. Under the parachute you turn to face
+where you look.
 
 In the harbour, press P to auto-park at the jetty (eight moorings, so the
 whole crew can park at once). Stopped by the shore, press X to step out and
 walk (WASD, Shift to run, Space to jump, E to sit, talk or use the bounty
 board in the tavern). R takes you straight back to your plane.
+
+Ended up in the sea? Swim with WASD (Shift swims faster) and press E by your
+plane to climb aboard. Stopped on open water, X jumps out of the plane for
+a swim.
+
+Day and night: a whole day takes 30 minutes. At night planes show wingtip
+lights and your plane has a landing light; the lighthouse and the harbour
+light up. When you play together everyone sees the host's time. To try
+another time: Esc > Options > Graphics > Time of day. Everyone also hears
+the host's music track (your own music volume still applies).
 
 Customise: L, then "Customise plane and pilot" to pick your paint and your
 pilot's jacket, scarf and helmet. Everyone sees your colours.
