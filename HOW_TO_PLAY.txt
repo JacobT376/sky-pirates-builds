@@ -64,8 +64,8 @@ Mouse to aim and fly, left mouse or Space to fire, Shift/Ctrl throttle
 you fly with the mouse), mouse wheel zooms the camera, hold right mouse to
 look around. L opens the loadout and multiplayer menu, Esc opens options
 (volume and music, graphics, exit), R resets your plane.
-Slow PC? Esc > Options > Graphics > Performance mode gives you the phone
-version's lighter island.
+Slow PC? Esc > Options > Graphics: pick a lower Quality (Low, Medium, High,
+Ultra) or a lower resolution. Each setting can also be changed on its own.
 
 Press G to open the canopy and draw your revolver (aim with the mouse), any
 time: in the plane, on foot, under the parachute or treading water. Going
@@ -92,6 +92,31 @@ Customise: L, then "Customise plane and pilot" to pick your paint and your
 pilot's jacket, scarf and helmet. Everyone sees your colours.
 
 Up to eight players can join one game.
+
+New in 0.7
+----------
+Weather: clear skies, cloud, rain, storms with lightning, and fog, changing
+every few minutes. Everyone online sees the same weather and lightning.
+Rain & thunder has its own volume slider. Your lights come on by
+themselves at night and in bad weather. Hold N to go dark: every light off.
+
+Hideout ambushes: fly low over a bandit hideout on the outer islands and
+the gang scrambles from their jetty. Strafe their planes and fuel tanks
+before they're up. Do enough damage and you're paid; then that hideout is
+quiet for 20 minutes.
+
+Squadron: hire wingmen in the logbook (L). Hold the middle mouse button for
+the order wheel: send them after a target, or take over a wingman's plane.
+Levels: contracts earn experience; harder contracts need a higher level.
+
+Gull Rock has a town, Gullhaven, with townsfolk to talk to and shops.
+Gulls live on every island (and sometimes drop something on your plane).
+Sea caves run through Gull Rock and some outer islands: you can fly
+through them.
+
+TAB map: contracts show as diamonds, the escorted mail plane in blue.
+Esc > Gameplay > metric units if you prefer km to nautical miles.
+Hold R to respawn at Gull Rock; the flare gun (1,000 coins) brings a plane to you.
 
 If the game crashes
 -------------------
